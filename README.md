@@ -1,21 +1,20 @@
-# 📈 Stock Portfolio Tracker
+Stock Portfolio Tracker
 
 A console-based stock tracker that calculates the total value of a user's investments using hardcoded stock prices, with an option to save the report as a CSV file.
 
 ---
 
-## 📌 Project Info
+Project Info
 
 | Detail | Info |
 |---|---|
-| Task | Task 2 — Stock Portfolio Tracker |
+| Task — Stock Portfolio Tracker |
 | Language | Python 3 |
 | Libraries Used | `csv`, `datetime` (both built-in) |
 | Type | Console / Terminal Application |
 
 ---
-
-## 🧠 Python Concepts Used
+ Python Concepts Used
 
 | Concept | Where it's applied |
 |---|---|
@@ -29,7 +28,7 @@ A console-based stock tracker that calculates the total value of a user's invest
 
 ---
 
-## 🎮 How It Works
+How It Works
 
 1. The program shows a list of available stocks and their prices
 2. You enter a stock symbol (e.g. `AAPL`) and how many shares you own
@@ -40,7 +39,7 @@ A console-based stock tracker that calculates the total value of a user's invest
 
 ---
 
-## 🖥️ Demo
+Demo
 
 ```
 ============================================
@@ -95,9 +94,7 @@ A console-based stock tracker that calculates the total value of a user's invest
 ```
 
 ---
-
-## ⚙️ Program Flow
-
+ Program Flow
 ```
 Program starts
       │
@@ -130,7 +127,7 @@ save_to_csv()  (optional)
 
 ---
 
-## 📁 Project Structure
+Project Structure
 
 ```
 CodeAlpha_StockPortfolioTracker/
@@ -141,11 +138,8 @@ CodeAlpha_StockPortfolioTracker/
 ├── sample_output.csv      # Example of the generated report format
 └── .gitignore             # Excludes generated reports and cache files
 ```
-
 ---
-
-## 🔧 Functions Overview
-
+Functions Overview
 | Function | What it does |
 |---|---|
 | `show_available_stocks()` | Displays all stocks and prices from the dictionary |
@@ -156,7 +150,7 @@ CodeAlpha_StockPortfolioTracker/
 
 ---
 
-## 📊 Dictionaries Used in This Project
+Dictionaries Used in This Project
 
 | Dictionary | Purpose |
 |---|---|
@@ -164,9 +158,7 @@ CodeAlpha_StockPortfolioTracker/
 | `portfolio` | Built from user input — maps each owned stock symbol to quantity |
 
 ---
-
-## 🛡️ Edge Cases Handled
-
+ Edge Cases Handled
 - **Invalid stock symbol** — rejected with a message listing valid options
 - **Negative or zero quantity** — rejected, asks again
 - **Non-numeric quantity** — caught with `try/except`, asks again
@@ -175,7 +167,7 @@ CodeAlpha_StockPortfolioTracker/
 
 ---
 
-## ▶️ How to Run
+How to Run
 
 ```bash
 # Make sure Python 3 is installed
@@ -191,7 +183,6 @@ After running with the "save" option, check the project folder for `portfolio_re
 
 ---
 
-## 👤 Author
+Author
 
-**Your Name**  
-[GitHub](https://github.com/your-username) · [LinkedIn](https://linkedin.com/in/your-profile)
+SURAJ KUMAR SINGH  
