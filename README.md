@@ -1,20 +1,20 @@
-Stock Portfolio Tracker
+# Stock Portfolio Tracker
 
 A console-based stock tracker that calculates the total value of a user's investments using hardcoded stock prices, with an option to save the report as a CSV file.
 
 ---
 
-Project Info
+## Project Info
 
 | Detail | Info |
 |---|---|
-| Task — Stock Portfolio Tracker |
+| Task |— Stock Portfolio Tracker |
 | Language | Python 3 |
 | Libraries Used | `csv`, `datetime` (both built-in) |
 | Type | Console / Terminal Application |
 
 ---
- Python Concepts Used
+ ## Python Concepts Used
 
 | Concept | Where it's applied |
 |---|---|
@@ -28,7 +28,7 @@ Project Info
 
 ---
 
-How It Works
+## How It Works
 
 1. The program shows a list of available stocks and their prices
 2. You enter a stock symbol (e.g. `AAPL`) and how many shares you own
@@ -39,7 +39,7 @@ How It Works
 
 ---
 
-Demo
+## Demo
 
 ```
 ============================================
@@ -94,7 +94,7 @@ Demo
 ```
 
 ---
- Program Flow
+## Program Flow
 ```
 Program starts
       │
@@ -127,7 +127,7 @@ save_to_csv()  (optional)
 
 ---
 
-Project Structure
+## Project Structure
 
 ```
 CodeAlpha_StockPortfolioTracker/
@@ -139,7 +139,7 @@ CodeAlpha_StockPortfolioTracker/
 └── .gitignore             # Excludes generated reports and cache files
 ```
 ---
-Functions Overview
+## Functions Overview
 | Function | What it does |
 |---|---|
 | `show_available_stocks()` | Displays all stocks and prices from the dictionary |
@@ -150,7 +150,7 @@ Functions Overview
 
 ---
 
-Dictionaries Used in This Project
+## Dictionaries Used in This Project
 
 | Dictionary | Purpose |
 |---|---|
@@ -167,7 +167,7 @@ Dictionaries Used in This Project
 
 ---
 
-How to Run
+## How to Run
 
 ```bash
 # Make sure Python 3 is installed
@@ -183,6 +183,5 @@ After running with the "save" option, check the project folder for `portfolio_re
 
 ---
 
-Author
-
+## Author
 SURAJ KUMAR SINGH  
