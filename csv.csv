@@ -1,0 +1,9 @@
+Stock Portfolio Report
+Generated On,2026-06-20 14:30:00
+
+Symbol,Quantity,Price per Share (USD),Total Value (USD)
+AAPL,10,180.00,1800.00
+TSLA,5,250.00,1250.00
+MSFT,3,415.00,1245.00
+
+,,TOTAL INVESTMENT,4295.00
